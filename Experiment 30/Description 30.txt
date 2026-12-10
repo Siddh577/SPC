@@ -1,1 +1,0 @@
-Menu-driven string program: switch for the menu and string.h functions (strlen, strcat, strcpy, strcmp). strrev isn't in standard C, so it's done manually with a swap loop.

@@ -1,0 +1,13 @@
+PRACTICAL 06: DATA TYPES AND TYPE MODIFIERS
+ 
+Objective: Demonstrate different data types and type modifiers, print their sizes using sizeof() and perform sample arithmetic operations.
+ 
+Description: Each C data type takes a different amount of memory, which depends on the compiler and system. The sizeof() operator reports this size, and basic arithmetic is performed on integers to see the results.
+ 
+Tasks:
+1. Print the size of char, short, int, long, long long, float, double and long double using sizeof().
+2. Use type modifiers such as unsigned, short and long.
+3. Perform sample arithmetic operations (+, -, *, /, %).
+4. Compare the sizes and results.
+ 
+Learning outcome: Understand data types, type modifiers and how to choose a suitable type for a problem.

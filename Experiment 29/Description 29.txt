@@ -1,1 +1,0 @@
-Array of structures with an array inside the structure: five employees, each with an ID, a name and an array of three values (p[3]).

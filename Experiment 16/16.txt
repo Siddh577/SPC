@@ -1,0 +1,13 @@
+PRACTICAL 16: STAR PATTERNS
+ 
+Objective: Print two star patterns: a left-aligned triangle and a right-aligned triangle.
+ 
+Description: Pattern programs use nested loops. The outer loop controls the rows, the inner loop prints the stars in each row, and an extra loop prints leading spaces to push the second pattern to the right.
+ 
+Tasks:
+1. Use nested for loops to print the left-aligned star triangle (6 rows).
+2. Add a loop for spaces to print the right-aligned triangle.
+3. Print both patterns one after the other.
+4. Verify the output shape.
+ 
+Learning outcome: Understand nested loops and pattern printing.

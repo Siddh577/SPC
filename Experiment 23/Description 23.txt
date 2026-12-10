@@ -1,1 +1,0 @@
-Duplicates in an array: nested loops comparing each element with the later ones, and skipping values already checked so each duplicate prints once.

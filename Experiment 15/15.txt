@@ -1,0 +1,13 @@
+PRACTICAL 15: SWITCH-CASE PROGRAMS
+ 
+Objective: Write programs using the switch case statement to (i) check whether an input alphabet is a vowel or consonant and (ii) check whether a number is positive, negative or zero.
+ 
+Description: The switch statement chooses one of many cases. Multiple vowel cases share a single output, and for the number check, the sign is converted to a value (-1, 0, 1) that the switch can test.
+ 
+Tasks:
+1. Read a character and use switch to find if it is a vowel or consonant.
+2. Read a number and use switch to find if it is positive, negative or zero.
+3. Use break and default properly.
+4. Test with different inputs.
+ 
+Learning outcome: Understand multi-way selection using the switch statement.

@@ -1,0 +1,13 @@
+PRACTICAL 26: STRUCTURE FOR STUDENT DETAILS
+ 
+Objective: Implement a structure for student details, store multiple students in an array and display their information.
+ 
+Description: A structure groups different data types (name, roll number, marks) into one user-defined type. An array of such structures stores the records of many students.
+ 
+Tasks:
+1. Define a structure for student details.
+2. Declare an array of structures.
+3. Read details for multiple students.
+4. Display the information of all students.
+ 
+Learning outcome: Understand structures and arrays of structures.

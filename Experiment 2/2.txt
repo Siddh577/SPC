@@ -1,0 +1,13 @@
+PRACTICAL 02: HELLO, C! PROGRAM WITH COMMENTS AND BASIC SYNTAX
+ 
+Objective: Write a simple C program that prints "Hello, C!" and experiment with comments, the main() function and basic syntax.
+ 
+Description: A small program used to get comfortable with C's skeleton: the #include line, the main() function, braces, semicolons and printf(). Single-line (//) and multi-line (/* */) comments are added to show that the compiler ignores them.
+ 
+Tasks:
+1. Write a program that prints "Hello, C!" using printf().
+2. Add single-line and multi-line comments.
+3. Experiment with the main() function and basic syntax rules.
+4. Compile and run the program.
+ 
+Learning outcome: Understand the basic structure of a C program and the role of comments and main().

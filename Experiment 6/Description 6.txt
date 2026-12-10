@@ -1,0 +1,1 @@
+Data types and sizeof(): type modifiers (short, long, unsigned) and their sizes, which vary by compiler and system, plus basic arithmetic including / and %.

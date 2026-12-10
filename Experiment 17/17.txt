@@ -1,0 +1,14 @@
+PRACTICAL 17: NUMBER PATTERN (MULTIPLICATION TABLE GRID)
+ 
+Objective: Print a 6 x 6 number pattern where each row is a multiple table (1 2 3 4 5 6, 2 4 6 8 10 12, ... 6 12 18 24 30 36).
+ 
+Description: Each value in the grid is the product of its row number and column number, so a nested loop printing i * j produces the whole pattern.
+ 
+Tasks:
+1. Use an outer loop for rows 1 to 6.
+2. Use an inner loop for columns 1 to 6.
+3. Print the product of row and column.
+4. Move to a new line after each row.
+ 
+Learning outcome: Understand how nested loops generate number patterns.
+ 

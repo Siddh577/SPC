@@ -1,1 +1,0 @@
-Math expressions: math.h and sqrt(), formulas for V, S, T and H, and double for accuracy.

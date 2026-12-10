@@ -1,0 +1,13 @@
+PRACTICAL 25: TRANSPOSE OF A MATRIX
+ 
+Objective: Use the array concept to find the transpose of a matrix.
+ 
+Description: The transpose is formed by swapping rows and columns, so the element at position [i][j] moves to position [j][i].
+ 
+Tasks:
+1. Read a matrix into a 2D array.
+2. Store the transpose in another array by swapping indices.
+3. Print the original matrix.
+4. Print the transposed matrix.
+ 
+Learning outcome: Understand 2D array indexing and row-column manipulation.

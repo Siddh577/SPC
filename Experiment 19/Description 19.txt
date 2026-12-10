@@ -1,0 +1,1 @@
+Primes in an interval: a user-defined function that returns 0 or 1, and checking divisors only up to √n for efficiency.

@@ -1,0 +1,13 @@
+PRACTICAL 30: MENU-DRIVEN STRING FUNCTIONS PROGRAM
+ 
+Objective: Write a menu-driven program to show the use of built-in string functions such as strlen, strcat, strcpy, strcmp and strrev.
+ 
+Description: A switch-based menu lets the user pick a string operation, and the program runs it using functions from string.h. The menu repeats until the user chooses to exit.
+ 
+Tasks:
+1. Display a menu of string operations.
+2. Read the choice and the string(s) from the user.
+3. Perform the operation using strlen, strcat, strcpy, strcmp or strrev.
+4. Repeat until the user chooses to exit.
+ 
+Learning outcome: Understand string handling and the use of the standard string library.

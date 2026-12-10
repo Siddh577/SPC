@@ -1,3 +1,0 @@
-Switch-case, two parts:
-    - (i) Vowel or consonant: grouped case labels (fall-through) for the lowercase and uppercase vowels, with default for consonants.
-    - (ii) Positive, negative or zero: a switch can't take a range, so the ternary expression n>0 ? 1 : (n<0 ? -1 : 0) is converted into the cases 1, -1 and 0.

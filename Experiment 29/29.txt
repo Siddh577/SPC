@@ -1,0 +1,13 @@
+PRACTICAL 29: EMPLOYEE RECORDS - ARRAY OF STRUCTURE AND ARRAY WITHIN STRUCTURE
+ 
+Objective: Store the information of five employees using both an array of structures and an array within a structure.
+ 
+Description: An array of structures holds the five employee records, while an array inside the structure (for example a character array for the name or an array of salaries) stores multiple values for each employee.
+ 
+Tasks:
+1. Define an employee structure containing an array member.
+2. Declare an array of five employee structures.
+3. Read the details of all five employees.
+4. Display the stored information.
+ 
+Learning outcome: Understand nesting of arrays and structures for storing complex data

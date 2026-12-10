@@ -1,0 +1,4 @@
+. Loop jump statements:
+    - (a) First 10 Fibonacci numbers: a fixed-count loop with the same term-update logic as experiment 14.
+    - (b) Sum of even numbers up to N: a loop that steps by 2.
+    - (c) continue and goto: continue skips an iteration and goto jumps out of the loop. The program has no break, so the aim's mention of it isn't demonstrated.

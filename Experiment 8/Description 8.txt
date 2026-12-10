@@ -1,0 +1,1 @@
+Ternary operator and type casting: nested ?: to find the max of three numbers, and explicit casting like (int)f and (float)a/b. Casting a float to int truncates the decimal part.

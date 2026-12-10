@@ -1,0 +1,13 @@
+PRACTICAL 12: ARMSTRONG NUMBER
+ 
+Objective: Check whether a number is an Armstrong number or not using a for loop.
+ 
+Description: An Armstrong number equals the sum of its digits each raised to the power of the number of digits (e.g. 153 = 1^3 + 5^3 + 3^3). The program extracts digits with % and / and compares the sum with the original number.
+ 
+Tasks:
+1. Read a number and count its digits.
+2. Use a for loop to extract each digit and add its power to a sum.
+3. Compare the sum with the original number.
+4. Print whether it is an Armstrong number.
+ 
+Learning outcome: Understand digit extraction and the use of loops with conditions

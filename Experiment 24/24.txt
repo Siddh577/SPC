@@ -1,0 +1,13 @@
+PRACTICAL 24: MATRIX MULTIPLICATION
+ 
+Objective: Multiply two matrices using multi-dimensional arrays.
+ 
+Description: Each element of the result matrix is the sum of products of a row of the first matrix and a column of the second. This needs three nested loops, and the number of columns of the first matrix must equal the number of rows of the second.
+ 
+Tasks:
+1. Read the order and elements of both matrices.
+2. Check that multiplication is possible.
+3. Multiply using three nested loops.
+4. Print the product matrix.
+ 
+Learning outcome: Understand multi-dimensional arrays and nested loop logic.

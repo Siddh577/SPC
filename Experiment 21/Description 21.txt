@@ -1,0 +1,5 @@
+. Storage classes:
+    - auto: local variable, recreated on every call.
+    - static: keeps its value between calls.
+    - register: a request to keep the variable in a CPU register for speed.
+    - extern: refers to a global variable.

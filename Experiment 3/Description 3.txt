@@ -1,1 +1,0 @@
-Macros: #define constants and a macro with an argument, SQ(x). The preprocessor does text replacement before compilation, and comments are ignored.

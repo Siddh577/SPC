@@ -1,0 +1,1 @@
+if-else ladder and switch-case: the ladder checks conditions top to bottom to assign a grade, and the switch displays the remark for that grade.

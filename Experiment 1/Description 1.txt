@@ -1,1 +1,0 @@
-Setup and Hello World: installing GCC/Code::Blocks, program structure, #include, main(), and the compilation flow (preprocess → compile → link → run).

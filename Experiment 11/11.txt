@@ -1,0 +1,13 @@
+PRACTICAL 11: SUM OF FIRST N NATURAL NUMBERS (WHILE LOOP)
+ 
+Objective: Create a program using a while loop to print the sum of the first n natural numbers.
+ 
+Description: A while loop repeats as long as its condition is true. Here it adds 1, 2, 3 ... n one by one into a running total.
+ 
+Tasks:
+1. Read the value of n.
+2. Initialise a counter and a sum variable.
+3. Use a while loop to add the numbers from 1 to n.
+4. Print the final sum.
+ 
+Learning outcome: Understand the working of the while loop and accumulating a sum.

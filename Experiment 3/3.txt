@@ -1,0 +1,13 @@
+PRACTICAL 03: MACROS AND PREPROCESSOR DIRECTIVES
+ 
+Objective: Write a program using macros and preprocessor directives, including #define constants and the stdio.h header.
+ 
+Description: The preprocessor runs before compilation and replaces macro names with their values. Here, #define is used for constants (PI, MAX) and for a macro with an argument (SQ(x)), and comments are used to show they do not affect the output.
+ 
+Tasks:
+1. Include stdio.h using #include.
+2. Create constants and a function-like macro using #define.
+3. Use the macros to compute and print a result (e.g. area of a circle).
+4. Add comments and observe that they have no effect on the output.
+ 
+Learning outcome: Understand how the preprocessor works and how macros make code readable and reusable.

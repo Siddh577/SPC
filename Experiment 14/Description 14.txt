@@ -1,0 +1,1 @@
+Fibonacci series: a loop that updates a, b and c (the previous two terms) in each iteration.

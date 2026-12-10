@@ -1,0 +1,1 @@
+Count digits and reverse a number: a while loop using % and / to peel off digits, and r = r*10 + digit to build the reverse. Zero is handled as a special case.

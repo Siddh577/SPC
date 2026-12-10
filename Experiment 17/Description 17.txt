@@ -1,1 +1,0 @@
-Number pattern (multiplication table): nested loops where each value is i*j.

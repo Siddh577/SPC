@@ -1,0 +1,13 @@
+PRACTICAL 23: FIND DUPLICATES IN AN ARRAY
+ 
+Objective: Given an array of integers, find all duplicate elements.
+ 
+Description: Each element is compared with the elements after it. If a match is found, the value is reported as a duplicate, taking care to print each duplicate only once.
+ 
+Tasks:
+1. Read the size and elements of the array.
+2. Compare each element with the remaining elements using nested loops.
+3. Mark and print the duplicate values.
+4. Test with and without duplicates.
+ 
+Learning outcome: Understand searching and comparing elements in an array.

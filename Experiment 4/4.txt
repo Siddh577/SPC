@@ -1,0 +1,13 @@
+PRACTICAL 04: FORMATTED INPUT AND OUTPUT
+ 
+Objective: Take a student's name, age and marks in three subjects from the user and print the details in a formatted way.
+ 
+Description: Demonstrates reading values with scanf() and displaying them with printf() using the right format specifiers (%s, %d). The total of the three marks is also calculated and shown.
+ 
+Tasks:
+1. Declare variables for name, age and three marks.
+2. Read the values using scanf().
+3. Print the details in a neat format using printf().
+4. Calculate and display the total marks.
+ 
+Learning outcome: Understand formatted input and output using scanf() and printf().

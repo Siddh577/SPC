@@ -1,0 +1,1 @@
+Matrix multiplication: the condition c1 == r2, three nested loops, and m[i][j] += a[i][k]*b[k][j].

@@ -1,0 +1,13 @@
+PRACTICAL 19: PRIME NUMBERS BETWEEN INTERVALS USING A FUNCTION
+ 
+Objective: Display all prime numbers between two given numbers using a function.
+ 
+Description: A function that checks whether one number is prime is called repeatedly for each number in the given range. This keeps the main program short and the logic reusable.
+ 
+Tasks:
+1. Read the lower and upper limits.
+2. Write a function that returns whether a number is prime.
+3. Call it for every number in the range.
+4. Print the primes found.
+ 
+Learning outcome: Understand function definition, calling and return values.

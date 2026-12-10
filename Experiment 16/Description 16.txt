@@ -1,0 +1,1 @@
+Star patterns: nested for loops, where the outer loop controls rows and the inner loop controls stars. The right-aligned pattern needs an extra loop for leading spaces.

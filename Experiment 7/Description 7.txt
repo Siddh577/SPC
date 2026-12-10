@@ -1,1 +1,0 @@
-All operator types: arithmetic, relational, logical, assignment (+=, etc.), increment/decrement, and bitwise (& | ^ ~ << >>). Relational and logical operators return 1 or 0.

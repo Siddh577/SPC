@@ -1,0 +1,13 @@
+PRACTICAL 08: TERNARY OPERATOR AND TYPE CASTING
+ 
+Objective: Find the maximum of three numbers using the ternary operator and perform type casting between int, float and char.
+ 
+Description: The ternary operator (?:) is a compact form of if-else. Type casting converts a value from one data type to another, for example int to float to avoid losing the decimal part in division.
+ 
+Tasks:
+1. Read three numbers.
+2. Find the largest using nested ternary operators.
+3. Perform explicit type casting between int, float and char.
+4. Print and compare the results.
+ 
+Learning outcome: Understand conditional expressions and explicit type conversion.

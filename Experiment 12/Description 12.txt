@@ -1,0 +1,1 @@
+Armstrong number: a for loop with digit extraction (%10, /10), counting the digits, and raising each digit to that power (nested loop).

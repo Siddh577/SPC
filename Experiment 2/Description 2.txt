@@ -1,0 +1,1 @@
+Hello, C!: single-line // and multi-line /* */ comments, printf(), main() as the entry point, and basic syntax (semicolons, braces).

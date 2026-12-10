@@ -1,1 +1,0 @@
-D and 2D arrays: total, average, max and min of the marks, plus matrix addition element by element.

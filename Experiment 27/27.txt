@@ -1,0 +1,13 @@
+PRACTICAL 27: ADD TWO DISTANCES USING STRUCTURES
+ 
+Objective: Add two distances given in feet and inches using structures.
+ 
+Description: Each distance is stored in a structure with feet and inches members. After adding, inches of 12 or more are converted to feet.
+ 
+Tasks:
+1. Define a structure with feet and inches members.
+2. Read two distances.
+3. Add them and convert extra inches into feet.
+4. Print the total distance.
+ 
+Learning outcome: Understand accessing structure members and performing calculations with them.

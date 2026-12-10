@@ -1,0 +1,13 @@
+PRACTICAL 20: USER-DEFINED FUNCTIONS
+ 
+Objective: Write user-defined functions for (a) calculating factorial, (b) checking a prime number and (c) swapping two numbers.
+ 
+Description: Each task is placed in its own function. Factorial and prime check return values, while swapping uses pointers (call by reference) so the change is visible in main().
+ 
+Tasks:
+1. Write and call a function to calculate factorial.
+2. Write and call a function to check a prime number.
+3. Write and call a function to swap two numbers using pointers.
+4. Print the results from main().
+ 
+Learning outcome: Understand modular programming, parameter passing and call by reference.

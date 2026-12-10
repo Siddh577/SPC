@@ -1,1 +1,0 @@
-Factorial, prime check and swap: function definition and calling, return values, and call by reference using pointers (*x, &a) for the swap.

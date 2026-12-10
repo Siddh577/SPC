@@ -1,0 +1,1 @@
+Array of structures: a student structure (roll, name, marks) stored for many students, with members accessed using the dot operator.

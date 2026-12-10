@@ -1,0 +1,13 @@
+PRACTICAL 09: EVALUATING MATHEMATICAL EQUATIONS
+ 
+Objective: Write a program to evaluate the equations (i) V = u + at, (ii) S = ut + 1/2at^2, (iii) T = 2a + sqrt(b) + 9c, (iv) H = sqrt(b^2 + p^2).
+ 
+Description: Converts physics and algebra formulas into C expressions. Input values are read, the formulas are applied, and math.h functions such as sqrt() and pow() are used where needed.
+ 
+Tasks:
+1. Read the required input values (u, a, t, b, c, p).
+2. Write each formula as a C expression using float or double.
+3. Use sqrt() and pow() from math.h.
+4. Print the value of V, S, T and H.
+ 
+Learning outcome: Understand how to translate mathematical formulas into C code and use math library functions.

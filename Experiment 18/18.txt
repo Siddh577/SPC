@@ -1,0 +1,13 @@
+PRACTICAL 18: LOOPS AND JUMP STATEMENTS
+ 
+Objective: Write programs to (a) print the first 10 Fibonacci numbers, (b) find the sum of even numbers till N, and (c) use break, continue and goto in a loop.
+ 
+Description: Combines loop practice with jump statements. break exits a loop early, continue skips to the next iteration, and goto jumps to a labelled statement.
+ 
+Tasks:
+1. Print the first 10 Fibonacci numbers.
+2. Calculate the sum of all even numbers up to N.
+3. Use break and continue inside a loop.
+4. Use goto with a label and observe the flow.
+ 
+Learning outcome: Understand loop control using break, continue and goto

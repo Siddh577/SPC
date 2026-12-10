@@ -1,0 +1,13 @@
+PRACTICAL 28: ADD TWO COMPLEX NUMBERS USING STRUCTURES
+ 
+Objective: Add two complex numbers using structures in C.
+ 
+Description: A complex number has a real and an imaginary part, which fit naturally into a structure. The real parts are added together and the imaginary parts are added together.
+ 
+Tasks:
+1. Define a structure with real and imaginary members.
+2. Read two complex numbers.
+3. Add the real and imaginary parts separately.
+4. Print the result in the form a + bi.
+ 
+Learning outcome: Understand how structures represent real-world data types.

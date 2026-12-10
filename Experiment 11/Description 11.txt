@@ -1,0 +1,1 @@
+Sum of the first n natural numbers: a while loop with an accumulator, using long long to avoid overflow.

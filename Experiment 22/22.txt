@@ -1,0 +1,13 @@
+PRACTICAL 22: ARRAYS - MARKS ANALYSIS AND MATRIX ADDITION
+ 
+Objective: Store students' marks in an array, calculate the total, average and highest/lowest marks, and implement a 2D array for matrix addition.
+ 
+Description: A 1D array stores several marks under one name, and a loop is used to process them. A 2D array represents a matrix, and corresponding elements of two matrices are added.
+ 
+Tasks:
+1. Read marks into a 1D array.
+2. Calculate total, average, highest and lowest marks.
+3. Read two matrices into 2D arrays.
+4. Add them and print the resulting matrix.
+ 
+Learning outcome: Understand 1D and 2D arrays and traversing them with loops.

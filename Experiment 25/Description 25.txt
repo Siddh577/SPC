@@ -1,0 +1,1 @@
+Transpose: swapping the loop order so rows become columns. An r×c matrix becomes c×r.

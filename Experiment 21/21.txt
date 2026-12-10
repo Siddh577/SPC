@@ -1,0 +1,13 @@
+PRACTICAL 21: STORAGE CLASSES
+ 
+Objective: Experiment with auto, static, register and extern variables.
+ 
+Description: Storage classes decide a variable's lifetime, scope and storage location. A static variable keeps its value between function calls, whereas an auto variable is reset each time.
+ 
+Tasks:
+1. Declare and use auto variables inside functions.
+2. Use a static variable and observe that it keeps its value across calls.
+3. Use a register variable.
+4. Use an extern (global) variable across functions.
+ 
+Learning outcome: Understand the lifetime and scope of different storage classes.

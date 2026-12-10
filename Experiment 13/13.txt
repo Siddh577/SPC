@@ -1,0 +1,13 @@
+PRACTICAL 13: COUNT DIGITS AND REVERSE A NUMBER
+ 
+Objective: Count the digits in a number and print the reverse of that number.
+ 
+Description: Repeatedly taking the last digit with % 10 and removing it with / 10 lets you both count the digits and build the reversed number.
+ 
+Tasks:
+1. Read a number from the user.
+2. Count its digits using a loop.
+3. Build the reverse of the number using a loop.
+4. Print the digit count and the reversed number.
+ 
+Learning outcome: Understand loop-based number manipulation using the modulus and division operators.

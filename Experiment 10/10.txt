@@ -1,0 +1,14 @@
+PRACTICAL 10: GRADE CALCULATION USING IF-ELSE AND SWITCH
+ 
+Objective: Calculate grades from marks using an if-else ladder and display grade remarks using a switch-case.
+ 
+Description: Marks are mapped to a grade using an else-if ladder (e.g. A, B, C, D, F). The grade is then passed to a switch statement that prints a matching remark such as Excellent or Good.
+ 
+Tasks:
+1. Read the marks from the user.
+2. Decide the grade using an if-else / else-if ladder.
+3. Use a switch-case on the grade to print the remark.
+4. Test with different marks.
+ 
+Learning outcome: Understand decision-making using if-else ladders and the switch statement.
+ 

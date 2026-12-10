@@ -1,1 +1,0 @@
-Variables, constants and scope: int, float, char, const vs #define, naming conventions, and block scope, where an inner variable shadows an outer one.

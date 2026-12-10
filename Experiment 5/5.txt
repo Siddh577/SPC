@@ -1,0 +1,13 @@
+PRACTICAL 05: VARIABLES, CONSTANTS, NAMING AND SCOPE
+ 
+Objective: Declare variables of different types (int, float, char) and constants, assign values and print them, and experiment with naming conventions and scope.
+ 
+Description: Shows how data is stored in variables of different types and how constants (const and #define) differ from variables. A variable declared inside an inner block is used to show how scope hides an outer variable of the same name.
+ 
+Tasks:
+1. Declare int, float and char variables and assign values.
+2. Create constants using const and #define.
+3. Print all values with correct format specifiers.
+4. Declare a same-named variable in an inner block and observe scope.
+ 
+Learning outcome: Understand variable declaration, constants, naming conventions and block scope.
